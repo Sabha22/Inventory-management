@@ -28,27 +28,24 @@ A beginner-friendly Inventory Management System built using **Node.js**, **Expre
 
    ```bash
    npm init -y
-   npm install express sqlite3 ejs body-parser
+   npm install express sqlite3 cors
    ```
 
 3. Create the project structure:
 
    ```
    inventory-system/
-   ├── views/
-   │   ├── index.ejs
-   │   ├── add.ejs
-   │   └── edit.ejs
-   ├── public/
-   │   └── css/
-   ├── app.js
-   ├── database.db
+   ├── frontend/
+   │   ├── index.js
+   │   ├── script.js
+   ├── server.js
+   ├── inventory.db
    └── README.md
    ```
 
 4. Run the application:
    ```bash
-   node app.js
+   npm run start
    ```
    Your app will run on [http://localhost:5000](http://localhost:5000).
 
